@@ -1,1 +1,1 @@
-* [Hoja de trabajo](hoja-de-trabajo)
+* [Hoja de trabajo](https://github.com/miso-proyecto-final-2026/proyecto-final/wiki/Hoja-de-trabajo-%E2%80%94-Semana-2)
