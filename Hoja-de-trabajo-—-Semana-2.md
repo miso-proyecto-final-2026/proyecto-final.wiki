@@ -24,6 +24,7 @@
 | Seguridad | Acceso a datos sin consentimiento vigente | Bloquea y registra | 100 % valida consentimiento; pagos tokenizados/cifrados |
 | Modificabilidad | Cambiar proveedor externo (p. ej. KYC) | Cambio localizado en el adaptador | 1 componente; ≤ 2 persona-día |
 | Integración | Nuevo socio de distribución | Se integra vía API pública | ≤ 5 persona-día con el contrato publicado |
+| Rendimiento | Sistema realiza una solicitud de perfilamiento | Se reciben los datos de perfilamiento | p95 ≤ 400 ms / p99 ≤ 800 ms |
 
 ## 5. Backlog de arquitectura
 | ID | Historia | Atributo | Prioridad |
