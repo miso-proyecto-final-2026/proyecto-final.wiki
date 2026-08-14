@@ -13,8 +13,7 @@
 ## 3. Restricciones de tecnología
 - **RT1.** Integraciones externas simuladas con mocks/stubs.
 - **RT2.** Greenfield: sin sistemas legados.
-- **RT3.** Metas de escenarios de calidad fijas y no negociables.
-- **RT4.** Despliegue en la nube; stack: Flutter (móvil), React/TS (web), Java/Spring Boot (servicios).
+- **RT3.** Despliegue en la nube; stack: Flutter (móvil), React/TS (web), Java/Spring Boot (servicios).
 
 ## 4. Requisitos de calidad (escenarios)
 | Atributo | Estímulo (fuente) | Respuesta esperada | Medida |
