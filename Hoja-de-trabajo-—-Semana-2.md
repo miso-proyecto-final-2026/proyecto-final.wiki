@@ -29,13 +29,13 @@
 ## 5. Backlog de arquitectura
 | ID | Historia | Atributo | Prioridad |
 |---|---|---|---|
-| HA01 | Prototipo motor de cotización con caché | Rendimiento | Alta |
-| HA02 | Perfilamiento en línea con Open Data/Finance | Rendimiento | Alta |
-| HA03 | Autoescalado 500→50.000 cot/min | Escalabilidad | Alta |
-| HA04 | Tolerancia a caída de zona (multi-AZ) | Disponibilidad | Alta |
-| HA05 | Consentimiento + tokenización/cifrado de pagos | Seguridad | Alta |
-| HA06 | Patrón de adaptadores (cambio de proveedor) | Modificabilidad | Media |
-| HA07 | Contratos de API de socios | Integración | Media |
-| HA08 | Pago paramétrico idempotente por eventos | Disponibilidad | Alta |
-| HA09 | Descomposición en microservicios (ADR) | Modificabilidad | Alta |
-| HA10 | Sincrónico vs. asincrónico por flujo (ADR) | Modificabilidad | Media |
+| [HA01](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229583388&issue=miso-proyecto-final-2026%7Cproyecto-final%7C42)| Prototipo motor de cotización con caché | Rendimiento | Alta |
+| [HA02](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229584112&issue=miso-proyecto-final-2026%7Cproyecto-final%7C43) | Perfilamiento en línea con Open Data/Finance | Rendimiento | Alta |
+| [HA03](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229584286&issue=miso-proyecto-final-2026%7Cproyecto-final%7C44) | Autoescalado 500→50.000 cot/min | Escalabilidad | Alta |
+| [HA04](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229584547&issue=miso-proyecto-final-2026%7Cproyecto-final%7C45) | Tolerancia a caída de zona (multi-AZ) | Disponibilidad | Alta |
+| [HA05](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229584885&issue=miso-proyecto-final-2026%7Cproyecto-final%7C46) | Consentimiento + tokenización/cifrado de pagos | Seguridad | Alta |
+| [HA06](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229585298&issue=miso-proyecto-final-2026%7Cproyecto-final%7C47) | Patrón de adaptadores (cambio de proveedor) | Modificabilidad | Media |
+| [HA07](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229585530&issue=miso-proyecto-final-2026%7Cproyecto-final%7C48) | Contratos de API de socios | Integración | Media |
+| [HA08](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229585717&issue=miso-proyecto-final-2026%7Cproyecto-final%7C49) | Pago paramétrico idempotente por eventos | Disponibilidad | Alta |
+| [HA09](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229586285&issue=miso-proyecto-final-2026%7Cproyecto-final%7C50) | Descomposición en microservicios (ADR) | Modificabilidad | Alta |
+| [HA10](https://github.com/orgs/miso-proyecto-final-2026/projects/1/views/1?filterQuery=label%3AArchitecture&pane=issue&itemId=229586734&issue=miso-proyecto-final-2026%7Cproyecto-final%7C51) | Sincrónico vs. asincrónico por flujo (ADR) | Modificabilidad | Media |
